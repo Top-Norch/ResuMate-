@@ -1,0 +1,6 @@
+{
+  "name": "ResuMate",
+  "description": "An AI-powered application that collects user information and automatically generates professional CVs and resumes in multiple formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
